@@ -1,0 +1,47 @@
+body {
+  font-family: monospace;
+  background: linear-gradient(135deg, #ff1f1f, #ffffff);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.card {
+  background: white;
+  padding: 30px;
+  border-radius: 16px;
+  width: 360px;
+  box-shadow: 0 20px 40px rgba(0,0,0,.15);
+  text-align: center;
+}
+
+.logo {
+  width: 90px;
+  margin-bottom: 15px;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.generate {
+  background: #ff1f1f;
+  color: white;
+}
+
+.copy {
+  background: #111;
+  color: white;
+}
+
+.copy.success {
+  background: #16a34a;
+}
+
